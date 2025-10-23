@@ -60,7 +60,7 @@ void start_menu()
 	cout << "2.查看所有联系人" << endl;
 	cout << "3.搜索联系人" << endl;
 	cout << "4.删除联系人" << endl;
-	cout << "5.退出" << endl;
+	cout << "5.退出 " << endl;
 	cout << "======================" << endl;
 	cout << "请选择操作(1-5): ";
 }
